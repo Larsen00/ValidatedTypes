@@ -44,6 +44,12 @@ Pair.create [ box 1; box 1 ]     // Error ["List contains duplicate items, but u
 
 Needs the [.NET SDK 10](https://dotnet.microsoft.com/download) and the .NET 8 runtime.
 
+If `dotnet tool restore` says a file "came from another computer and might be blocked", unblock the
+files as described [here](https://stackoverflow.com/questions/74633494/how-to-get-rid-of-dotnet-tool-restore-error-under-entity-framework-migrations)
+and run it again.
+
+The project has only been tested on Windows 11.
+
 ```
 dotnet tool restore
 dotnet build
